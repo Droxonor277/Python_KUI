@@ -1,102 +1,102 @@
-# B3B33KUI – Kybernetika a umělá inteligence
+# B3B33KUI – Cybernetics and Artificial Intelligence
 
-Tento repozitář obsahuje zdrojové kódy a řešení praktických programovacích úloh z předmětu **B3B33KUI – Kybernetika a umělá inteligence** na Fakultě elektrotechnické ČVUT.
+This repository contains source code and solutions to practical programming assignments from the course **B3B33KUI – Cybernetics and Artificial Intelligence** at the Faculty of Electrical Engineering, Czech Technical University in Prague.
 
-Úlohy jsou implementovány převážně v jazyce **Python** a zaměřují se na základní algoritmy umělé inteligence, rozhodování, prohledávání stavového prostoru a strojové učení.
+The assignments are implemented primarily in **Python** and focus on fundamental algorithms in artificial intelligence, decision-making, state-space search, and machine learning.
 
-## Obsah repozitáře
+## Repository Contents
 
-### Řešitelnost N-puzzle
+### N-Puzzle Solvability
 
-Implementace algoritmu, který určuje, zda je zadané rozložení hlavolamu N-puzzle řešitelné. Řešení pracuje s hracími plochami o velikosti 3 × 3 a 4 × 4 a vyhodnocuje uspořádání jednotlivých dlaždic.
+Implementation of an algorithm that determines whether a given N-puzzle configuration is solvable. The solution works with 3 × 3 and 4 × 4 boards and evaluates the arrangement of individual tiles.
 
-### Prohledávání stavového prostoru
+### State-Space Search
 
-Agent hledající nejlevnější cestu mezi počátečním a cílovým stavem v prostředí bludiště. Řešení zohledňuje rozdílné ceny přechodů, používá vhodné datové struktury pro správu otevřených stavů a rekonstruuje výslednou cestu.
+An agent that searches for the least-cost path between an initial and a goal state in a maze environment. The solution considers different transition costs, uses suitable data structures for managing open states, and reconstructs the resulting path.
 
-Úloha demonstruje principy:
+The assignment demonstrates:
 
-* prohledávání grafů,
-* úplnosti a optimality algoritmů,
-* heuristického vyhledávání,
-* práce s prioritní frontou,
-* vyhodnocování ceny nalezené cesty.
+* graph search,
+* algorithm completeness and optimality,
+* heuristic search,
+* priority queues,
+* path cost evaluation.
 
 ### Reversi
 
-Implementace automatického hráče deskové hry Reversi. Agent vyhodnocuje možné tahy, simuluje další vývoj hry a vybírá tah podle herní strategie a heuristického ohodnocení hrací desky.
+Implementation of an automated player for the board game Reversi. The agent evaluates possible moves, simulates the future development of the game, and selects a move based on a game strategy and heuristic board evaluation.
 
-Řešení procvičuje:
+The solution practices:
 
-* adversariální prohledávání,
-* algoritmus minimax,
-* prořezávání herního stromu,
-* heuristické ohodnocení stavů,
-* rozhodování v časově omezeném prostředí.
+* adversarial search,
+* the minimax algorithm,
+* game-tree pruning,
+* heuristic state evaluation,
+* decision-making under time constraints.
 
-### Markovské rozhodovací procesy
+### Markov Decision Processes
 
-Řešení sekvenčního rozhodování za neurčitosti pomocí Markovského rozhodovacího procesu. Program vytváří optimální politiku pro jednotlivé stavy prostředí.
+Solution of sequential decision-making under uncertainty using a Markov decision process. The program creates an optimal policy for individual environment states.
 
-Implementovány jsou zejména algoritmy:
+The implemented methods include:
 
 * **Value Iteration**,
 * **Policy Iteration**,
-* výpočet hodnot stavů,
-* výběr optimálních akcí,
-* práce s odměnami a diskontním faktorem.
+* state-value calculation,
+* optimal action selection,
+* rewards and discount factors.
 
-### Posilované učení
+### Reinforcement Learning
 
-Agent se učí vhodnou strategii průchodem neznámého prostředí a na základě získaných odměn postupně sestavuje výslednou politiku.
+An agent learns a suitable strategy by exploring an unknown environment and gradually builds a policy based on the rewards it receives.
 
-Kód se zaměřuje na:
+The code focuses on:
 
-* interakci agenta s prostředím,
-* průzkum a využívání známých akcí,
-* aktualizaci hodnot stavů a akcí,
-* práci s tabulkou Q-hodnot,
-* maximalizaci očekávaného součtu odměn.
+* interaction between the agent and the environment,
+* exploration and exploitation,
+* state-value and action-value updates,
+* Q-value tables,
+* maximization of expected cumulative reward.
 
-### Klasifikace ručně psaných znaků
+### Handwritten Character Classification
 
-Implementace klasifikátorů pro rozpoznávání písmen a číslic z malých šedotónových obrázků.
+Implementation of classifiers for recognizing letters and digits from small grayscale images.
 
-Součástí řešení jsou:
+The solution includes:
 
-* načítání obrazových dat ve formátu PNG,
-* načítání skutečných tříd ze souborů DSV,
-* převod obrázků na numerické vektory,
-* výpočet vzdálenosti mezi obrázky,
-* klasifikátor **k nejbližších sousedů**,
-* **naivní bayesovský klasifikátor**,
-* export výsledků klasifikace,
-* vyhodnocení chybovosti a matice záměn.
+* loading image data in PNG format,
+* loading ground-truth labels from DSV files,
+* converting images into numerical vectors,
+* calculating distances between images,
+* a **k-nearest neighbors classifier**,
+* a **naive Bayes classifier**,
+* exporting classification results,
+* evaluating error rates and confusion matrices.
 
-Program lze ovládat prostřednictvím argumentů příkazové řádky a umožňuje zvolit použitý klasifikační algoritmus i jeho parametry.
+The program can be controlled using command-line arguments and allows the user to select the classification algorithm and its parameters.
 
-### Výběr optimálního klasifikátoru
+### Selecting the Optimal Classifier
 
-Analýza výsledků několika binárních klasifikátorů a výběr nejvhodnějšího klasifikátoru i jeho rozhodovacího parametru.
+Analysis of the results of several binary classifiers and selection of the most suitable classifier and decision threshold.
 
-Řešení využívá metriky a nástroje, jako jsou:
+The solution uses metrics and tools such as:
 
-* senzitivita a specificita,
-* falešně pozitivní a falešně negativní výsledky,
-* matice záměn,
-* ROC křivka,
-* výběr vhodného rozhodovacího prahu,
-* porovnávání klasifikátorů podle požadavků konkrétní aplikace.
+* sensitivity and specificity,
+* false-positive and false-negative results,
+* confusion matrices,
+* ROC curves,
+* decision-threshold selection,
+* classifier comparison based on application requirements.
 
-## Použité technologie
+## Technologies Used
 
 * Python 3
 * NumPy
 * Pillow
 * Gym
 * Matplotlib
-* prostředí Kuimaze
+* Kuimaze environment
 
-## Poznámka
+## Note
 
-Repozitář obsahuje studentská řešení vytvořená v rámci předmětu. Kódy slouží především ke studijním, demonstračním a archivním účelům.
+This repository contains student solutions created as part of the course. The code is intended primarily for educational, demonstration, and archival purposes.
